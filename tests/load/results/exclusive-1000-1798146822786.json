@@ -1,0 +1,32 @@
+{
+  "mode": "exclusive",
+  "virtualUsers": 1000,
+  "url": "http://localhost:4000",
+  "resourceId": "24aea3bb-d57c-468c-9cfe-ebda19fb5cb9",
+  "startedAt": "2026-12-24T21:13:42.783Z",
+  "wallClockMs": 7107,
+  "requestsPerSecond": 141,
+  "http201": 1,
+  "http409": 999,
+  "unexpected5xxOrNetwork": 0,
+  "otherStatuses": 0,
+  "conflictRatePercent": 99.9,
+  "latencyMs": {
+    "p50": 4366,
+    "p95": 6630,
+    "p99": 6811,
+    "max": 6847
+  },
+  "database": {
+    "activeBookings": 1,
+    "reservedUnitsMax": 0,
+    "overlappingActiveBookings": 0,
+    "overCapacitySlots": 0
+  },
+  "expectedWinners": 1,
+  "PASS": true,
+  "environment": {
+    "poolMax": 20,
+    "node": "v24.18.0"
+  }
+}
